@@ -30,3 +30,13 @@
 /* Impressum/Datenschutz */
 .legal h2{font-size:1.15rem;margin:1.6em 0 .4em;overflow-wrap:anywhere;hyphens:auto}
 .legal p{margin:.4em 0}
+
+
+/* Mobile: lange deutsche Wörter umbrechen, Footer-Links umbrechen (Audit 2026-12-08) */
+h2,h3,.lead{overflow-wrap:break-word}
+.site-footer nav{display:flex;flex-wrap:wrap;gap:6px 14px}
+.site-footer nav a{margin-right:0}
+@media (max-width:480px){.page-hero h1{font-size:2rem}}
+.wrap.two>*{min-width:0}
+.legal ol.terms{padding-left:1.6em;margin:.6em 0}
+.legal ol.terms li{margin:.5em 0}
