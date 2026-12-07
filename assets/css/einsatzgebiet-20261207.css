@@ -1,0 +1,49 @@
+/* Einsatzgebiet + Stadtseiten (lokale Vorbereitung, 2026-12-07) */
+.eg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:28px}
+.eg-card{display:flex;flex-direction:column;gap:8px;background:var(--panel2);border:1px solid var(--line);border-left:3px solid var(--signal);border-radius:var(--radius);padding:22px 22px 20px;color:var(--text);text-decoration:none}
+a.eg-card:hover,a.eg-card:focus-visible{border-color:var(--signal)}
+.eg-card h3{margin:0;font-size:1.45rem}
+.eg-card .eg-meta{color:var(--signal);font-weight:700;font-size:.95rem}
+.eg-card p{margin:0;color:var(--muted)}
+.eg-card .eg-more{margin-top:auto;padding-top:8px;font-weight:700;color:var(--text)}
+.eg-region h3{margin:0 0 6px}
+.eg-region .eg-kreis{color:var(--signal);font:600 .78rem/1.4 ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.14em}
+.eg-region ul{margin:10px 0 0;padding:0;list-style:none}
+.eg-region li{padding:7px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.eg-region li:last-child{border-bottom:0}
+.eg-region li span{color:var(--muted);white-space:nowrap}
+.eg-tablewrap{overflow-x:auto;margin-top:26px;border:1px solid var(--line);border-radius:var(--radius)}
+.eg-table{width:100%;border-collapse:collapse;font-size:.95rem;min-width:620px}
+.eg-table th,.eg-table td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.eg-table th{background:var(--panel2);color:var(--signal);font:700 .8rem/1.3 var(--cond);text-transform:uppercase;letter-spacing:.08em}
+.eg-table td.num,.eg-table th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.eg-table tr:last-child td{border-bottom:0}
+.eg-table .eg-out{color:var(--muted)}
+.eg-note{color:var(--muted);font-size:.92rem;margin-top:12px}
+.eg-facts{list-style:none;padding:0;margin:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.eg-facts li{display:flex;justify-content:space-between;gap:14px;padding:15px 20px;background:var(--panel);border-bottom:1px solid var(--line)}
+.eg-facts li:last-child{border-bottom:0}
+.eg-facts .k{color:var(--muted)}
+.eg-facts strong{text-align:right}
+.eg-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:28px 0 0;padding:0;list-style:none;counter-reset:egs}
+.eg-steps li{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px;counter-increment:egs}
+.eg-steps li::before{content:"0" counter(egs);display:block;font:600 .8rem ui-monospace,Menlo,monospace;color:var(--signal);margin-bottom:6px}
+.eg-steps li strong{display:block;font-size:1.1rem;margin-bottom:6px}
+.eg-steps li p{margin:0;color:var(--muted)}
+.eg-links{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0;padding:0;list-style:none}
+.eg-links a{display:inline-block;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:8px 16px;text-decoration:none;color:var(--text);font-weight:600}
+.eg-links a:hover,.eg-links a:focus-visible{border-color:var(--signal);color:var(--signal)}
+.eg-faq details{border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);padding:14px 18px;margin-top:10px}
+.eg-faq summary{cursor:pointer;font-weight:700}
+.eg-faq details p{margin:10px 0 0;color:var(--muted)}
+.page-hero h1 .hl{color:var(--signal)}
+@media (max-width:560px){.eg-facts li{flex-direction:column;gap:2px}.eg-facts strong{text-align:left}}
+/* Fußzeile: Links umbrechen lassen, damit auf dem Handy nichts seitlich übersteht */
+.site-footer nav{display:flex;flex-wrap:wrap;gap:6px 14px}
+.site-footer nav a{margin-right:0}
+/* Entfernungstabelle: auf dem Handy ohne seitliches Scrollen */
+@media (max-width:700px){
+  .eg-table{min-width:0;font-size:.86rem}
+  .eg-table th,.eg-table td{padding:9px 7px}
+  .eg-table .col-pop,.eg-table .col-kreis{display:none}
+}
