@@ -1,0 +1,5 @@
+/* Startseite: Hero-Diashow, zwei Fotos im Wechsel alle 5 s (reines CSS, CSP-konform) */
+.hero-media img{position:absolute;inset:0}
+.hero-media .hero-slide-2{opacity:0;animation:hero-ueberblendung 10s ease-in-out infinite}
+@keyframes hero-ueberblendung{0%,42%{opacity:0}50%,92%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.hero-media .hero-slide-2{display:none;animation:none}}
